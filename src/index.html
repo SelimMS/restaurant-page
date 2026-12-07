@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="./index.js"></script>
+    <title>Selim's Restaurant</title>
+  </head>
+  <body>
+    <header>
+      <nav role="tablist" aria-label="Restaurant pages">
+        <button id="home" type="button" role="tab" aria-selected="true" aria-controls="content" tabindex="0">Home</button>
+        <button id="menu" type="button" role="tab" aria-selected="false" aria-controls="content" tabindex="-1">Menu</button>
+        <button id="about" type="button" role="tab" aria-selected="false" aria-controls="content" tabindex="-1">About</button>
+      </nav>
+    </header>
+    <div id="content" role="tabpanel" aria-labelledby="home" tabindex="0">
+    </div>
+  </body>
+</html>
